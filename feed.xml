@@ -8,10 +8,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>en-US</language>
-    <lastBuildDate>Mon, 30 Nov 2026 06:23:45 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 14:28:12 +0000</lastBuildDate>
     <itunes:author>Eric Chi</itunes:author>
     <managingEditor>eric.chi1988@gmail.com (Eric Chi)</managingEditor>
-    <pubDate>Mon, 30 Nov 2026 07:23:41 +0100</pubDate>
+    <pubDate>Tue, 01 Dec 2026 15:28:07 +0100</pubDate>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
@@ -1773,6 +1773,14 @@ For upcoming events, enjoy free outdoor concerts at Budapest's historical venues
       <enclosure url="https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2026-11-30/HungaryDaily_Podcast_Final.mp3" length="24016186" type="audio/mpeg"/>
       <itunes:duration>16:40</itunes:duration>
       <pubDate>Mon, 30 Nov 2026 07:23:41 +0100</pubDate>
+    </item>
+    <item>
+      <title>The Hungarian Daily — 2026-12-01</title>
+      <description><![CDATA[Today's episode covers President András Baka signing the new wealth tax while referring sports conflict-of-interest legislation to the Constitutional Court, alongside Hungary's plan to phase out its Golden Visa program in 2027. We also examine S&P revising Hungary's credit rating outlook to stable, the upcoming December 8th end of retail price margin caps, and bilateral trade talks between Austrian Economy Minister Wolfgang Hattmannsdorfer and Hungarian Economy Minister István Kapitány. Today's featured Budapest events include the Wenckheim Palace Advent photo point and cultural programs, plus citywide Hanukkah celebrations. Tune in for your complete daily briefing on Hungarian business, economy, and culture.]]></description>
+      <guid isPermaLink="false">https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2026-12-01/HungaryDaily_Podcast_Final.mp3</guid>
+      <enclosure url="https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2026-12-01/HungaryDaily_Podcast_Final.mp3" length="21258910" type="audio/mpeg"/>
+      <itunes:duration>14:45</itunes:duration>
+      <pubDate>Tue, 01 Dec 2026 15:28:07 +0100</pubDate>
     </item>
   </channel>
 </rss>
