@@ -8,10 +8,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>en-US</language>
-    <lastBuildDate>Tue, 01 Dec 2026 14:28:12 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 20:17:59 +0000</lastBuildDate>
     <itunes:author>Eric Chi</itunes:author>
     <managingEditor>eric.chi1988@gmail.com (Eric Chi)</managingEditor>
-    <pubDate>Tue, 01 Dec 2026 15:28:07 +0100</pubDate>
+    <pubDate>Wed, 02 Dec 2026 21:17:55 +0100</pubDate>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
@@ -1781,6 +1781,14 @@ For upcoming events, enjoy free outdoor concerts at Budapest's historical venues
       <enclosure url="https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2026-12-01/HungaryDaily_Podcast_Final.mp3" length="21258910" type="audio/mpeg"/>
       <itunes:duration>14:45</itunes:duration>
       <pubDate>Tue, 01 Dec 2026 15:28:07 +0100</pubDate>
+    </item>
+    <item>
+      <title>The Hungarian Daily — 2026-12-02</title>
+      <description><![CDATA[Prime Minister Magyar unveils a major New Deal fund to spur economic growth from 2027 while Hungary nears a deal with Brussels to end daily migration fines. Meanwhile, South Korean battery makers navigate tightening regulations and Bayer Construct seeks a creditor deal amid a massive state refund demand. Enjoy over fifty magical Advent weekend programs across Budapest, and tune in for your daily briefing on the local business landscape.]]></description>
+      <guid isPermaLink="false">https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2026-12-02/HungaryDaily_Podcast_Final.mp3</guid>
+      <enclosure url="https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2026-12-02/HungaryDaily_Podcast_Final.mp3" length="12770159" type="audio/mpeg"/>
+      <itunes:duration>08:52</itunes:duration>
+      <pubDate>Wed, 02 Dec 2026 21:17:55 +0100</pubDate>
     </item>
   </channel>
 </rss>
