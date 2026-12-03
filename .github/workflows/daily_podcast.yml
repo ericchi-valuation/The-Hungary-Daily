@@ -2,11 +2,11 @@ name: The Hungarian Daily — Auto Podcast Generator
 
 on:
   schedule:
-    # 00:00 UTC = 02:00 Budapest Summer Time (CEST = UTC+2)
-    # Pipeline takes ~5-10 min (Kokoro TTS). Expected completion: 02:10-02:30 Budapest.
-    # ✔ 夏令時 (CEST = UTC+2): 00:00 UTC = 02:00 Budapest
-    # ⚠️ 冬令時 (CET  = UTC+1): 請改為 '0 1 * * *' (十月最後一個週日起)
-    - cron: '0 0 * * *'
+    # 23:17 UTC — 刻意避開整點：GitHub 在 UTC 整點（尤其 00:00）排程最擁擠，常延遲數小時。
+    # 冬令 (CET  = UTC+1): 23:17 UTC = 00:17 Budapest（已是當天日期）
+    # 夏令 (CEST = UTC+2): 23:17 UTC = 01:17 Budapest（已是當天日期）
+    # → 全年適用，不需要再隨夏令/冬令手動調整。
+    - cron: '17 23 * * *'
   workflow_dispatch: # Allow manual trigger from the GitHub Actions UI
 
 jobs:
