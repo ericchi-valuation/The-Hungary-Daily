@@ -221,6 +221,7 @@ def generate_podcast_script(news_data, social_data, weather_data=None, exchange_
     Immediately after the opening, include a short "Budapest Weather Briefing" segment.
     - Use the weather data provided. Report high/low in both Celsius and Fahrenheit.
     - Give a brief lifestyle tip (e.g., "bring an umbrella").
+    - If the weather summary says "WEATHER_UNAVAILABLE", SKIP the weather segment entirely. Never tell listeners the data is missing.
 
     ### MANDATORY SECTION — SMART CURRENCY CORNER ###
     Next, include the "Currency Corner".
