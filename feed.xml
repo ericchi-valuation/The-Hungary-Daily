@@ -8,10 +8,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>en-US</language>
-    <lastBuildDate>Thu, 03 Dec 2026 22:43:55 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:14:30 +0000</lastBuildDate>
     <itunes:author>Eric Chi</itunes:author>
     <managingEditor>eric.chi1988@gmail.com (Eric Chi)</managingEditor>
-    <pubDate>Thu, 03 Dec 2026 23:43:52 +0100</pubDate>
+    <pubDate>Fri, 04 Dec 2026 08:14:26 +0100</pubDate>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
@@ -1797,6 +1797,14 @@ For upcoming events, enjoy free outdoor concerts at Budapest's historical venues
       <enclosure url="https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2026-12-03/HungaryDaily_Podcast_Final.mp3" length="15888552" type="audio/mpeg"/>
       <itunes:duration>11:01</itunes:duration>
       <pubDate>Thu, 03 Dec 2026 23:43:52 +0100</pubDate>
+    </item>
+    <item>
+      <title>The Hungarian Daily — 2026-12-04</title>
+      <description><![CDATA[Hungary plans to end Russian gas imports by November 2027, Wallis emerges as the sole bidder for Tesco Hungary, and BYD leadership meets with officials ahead of a major factory opening. Today's events include the Káprázatos Karácsony holiday experiences and a magical illuminated gingerbread village near Budapest. Tune in for the latest economic updates, currency analysis, and local news tailored for professionals in the capital.]]></description>
+      <guid isPermaLink="false">https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2026-12-04/HungaryDaily_Podcast_Final.mp3</guid>
+      <enclosure url="https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2026-12-04/HungaryDaily_Podcast_Final.mp3" length="14232180" type="audio/mpeg"/>
+      <itunes:duration>09:52</itunes:duration>
+      <pubDate>Fri, 04 Dec 2026 08:14:26 +0100</pubDate>
     </item>
   </channel>
 </rss>
