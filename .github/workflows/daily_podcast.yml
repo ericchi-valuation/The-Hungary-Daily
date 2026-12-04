@@ -2,15 +2,47 @@ name: The Hungarian Daily — Auto Podcast Generator
 
 on:
   schedule:
-    # 23:17 UTC — 刻意避開整點：GitHub 在 UTC 整點（尤其 00:00）排程最擁擠，常延遲數小時。
-    # 冬令 (CET  = UTC+1): 23:17 UTC = 00:17 Budapest（已是當天日期）
-    # 夏令 (CEST = UTC+2): 23:17 UTC = 01:17 Budapest（已是當天日期）
-    # → 全年適用，不需要再隨夏令/冬令手動調整。
-    - cron: '17 23 * * *'
-  workflow_dispatch: # Allow manual trigger from the GitHub Actions UI
+    # GitHub 的免費排程不保證準時，有時延遲數小時、甚至整次被跳過。
+    # 所以設定多個時段當備援；下方 check job 會檢查今天的集數是否已經發布，
+    # 已發布就跳過，因此每天最多只會產出一集。
+    # 全部避開整點（整點最擁擠）。括號內為布達佩斯冬令 / 夏令時間：
+    - cron: '17 23 * * *'   # 主要  00:17 / 01:17
+    - cron: '47 0 * * *'    # 備援1 01:47 / 02:47
+    - cron: '23 2 * * *'    # 備援2 03:23 / 04:23
+    - cron: '53 3 * * *'    # 備援3 04:53 / 05:53
+  workflow_dispatch: # Allow manual trigger from the GitHub Actions UI (always runs)
+
+# 同一時間只跑一個；後到的會排隊，等前一個發布完再由 check job 判斷要不要跳過。
+concurrency:
+  group: daily-podcast
+  cancel-in-progress: false
 
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      skip: ${{ steps.check.outputs.skip }}
+    steps:
+      - name: 🔎 Has today's episode already been published?
+        id: check
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TODAY=$(TZ='Europe/Budapest' date +'%Y-%m-%d')
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "Manual trigger — always run."
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          elif gh release view "ep-${TODAY}" --repo "${{ github.repository }}" > /dev/null 2>&1; then
+            echo "ep-${TODAY} already exists — skipping this backup run."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "ep-${TODAY} not found — generating today's episode."
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
   build_podcast:
+    needs: check
+    if: needs.check.outputs.skip != 'true'
     runs-on: ubuntu-latest
     permissions:
       contents: write # Required for GitHub Releases and git push
