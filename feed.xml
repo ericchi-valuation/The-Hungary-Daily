@@ -8,10 +8,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>en-US</language>
-    <lastBuildDate>Fri, 04 Dec 2026 07:14:30 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 04:27:50 +0000</lastBuildDate>
     <itunes:author>Eric Chi</itunes:author>
     <managingEditor>eric.chi1988@gmail.com (Eric Chi)</managingEditor>
-    <pubDate>Fri, 04 Dec 2026 08:14:26 +0100</pubDate>
+    <pubDate>Sat, 05 Dec 2026 05:27:46 +0100</pubDate>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
@@ -1805,6 +1805,14 @@ For upcoming events, enjoy free outdoor concerts at Budapest's historical venues
       <enclosure url="https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2026-12-04/HungaryDaily_Podcast_Final.mp3" length="14232180" type="audio/mpeg"/>
       <itunes:duration>09:52</itunes:duration>
       <pubDate>Fri, 04 Dec 2026 08:14:26 +0100</pubDate>
+    </item>
+    <item>
+      <title>The Hungarian Daily — 2026-12-05</title>
+      <description><![CDATA[Fitch Ratings has revised Hungary's economic outlook to stable, marking a triple endorsement alongside Moody's and S&P that removes immediate junk status risks. Meanwhile, Hungary is reassessing the Russian-backed Paks nuclear project amidst regional energy shifts, and a new wealth tax proposal sparks debate among business leaders. Events featured include festive Advent programs around Lake Balaton and winter charm events in Esztergom. Tune in to stay ahead of the latest economic and business developments in Budapest.]]></description>
+      <guid isPermaLink="false">https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2026-12-05/HungaryDaily_Podcast_Final.mp3</guid>
+      <enclosure url="https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2026-12-05/HungaryDaily_Podcast_Final.mp3" length="15060366" type="audio/mpeg"/>
+      <itunes:duration>10:27</itunes:duration>
+      <pubDate>Sat, 05 Dec 2026 05:27:46 +0100</pubDate>
     </item>
   </channel>
 </rss>
