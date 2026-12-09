@@ -8,10 +8,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>en-US</language>
-    <lastBuildDate>Tue, 08 Dec 2026 08:17:49 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 07:53:21 +0000</lastBuildDate>
     <itunes:author>Eric Chi</itunes:author>
     <managingEditor>eric.chi1988@gmail.com (Eric Chi)</managingEditor>
-    <pubDate>Tue, 08 Dec 2026 09:17:43 +0100</pubDate>
+    <pubDate>Wed, 09 Dec 2026 08:53:14 +0100</pubDate>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
@@ -1837,6 +1837,14 @@ For upcoming events, enjoy free outdoor concerts at Budapest's historical venues
       <enclosure url="https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2026-12-08/HungaryDaily_Podcast_Final.mp3" length="13538159" type="audio/mpeg"/>
       <itunes:duration>09:24</itunes:duration>
       <pubDate>Tue, 08 Dec 2026 09:17:43 +0100</pubDate>
+    </item>
+    <item>
+      <title>The Hungarian Daily — 2026-12-09</title>
+      <description><![CDATA[Ray brings you the latest on December 09, 2026, covering major business and economic updates including a canceled CATL supplier investment, OTP's record banking bid, and Wizz Air's summer 2027 route expansions. Listeners also get a detailed look at new e-scooters rules coming January 1st, Richter's bullish pharmaceutical targets, and local weather and currency updates. Tune in to stay ahead of the curve on all things business and life in Budapest.]]></description>
+      <guid isPermaLink="false">https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2026-12-09/HungaryDaily_Podcast_Final.mp3</guid>
+      <enclosure url="https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2026-12-09/HungaryDaily_Podcast_Final.mp3" length="20563008" type="audio/mpeg"/>
+      <itunes:duration>14:16</itunes:duration>
+      <pubDate>Wed, 09 Dec 2026 08:53:14 +0100</pubDate>
     </item>
   </channel>
 </rss>
