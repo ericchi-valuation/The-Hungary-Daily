@@ -8,10 +8,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>en-US</language>
-    <lastBuildDate>Tue, 15 Dec 2026 16:52:21 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:03:47 +0000</lastBuildDate>
     <itunes:author>Eric Chi</itunes:author>
     <managingEditor>eric.chi1988@gmail.com (Eric Chi)</managingEditor>
-    <pubDate>Tue, 15 Dec 2026 17:52:17 +0100</pubDate>
+    <pubDate>Wed, 16 Dec 2026 01:03:43 +0100</pubDate>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
@@ -1893,6 +1893,14 @@ For upcoming events, enjoy free outdoor concerts at Budapest's historical venues
       <enclosure url="https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2026-12-15/HungaryDaily_Podcast_Final.mp3" length="9353969" type="audio/mpeg"/>
       <itunes:duration>06:29</itunes:duration>
       <pubDate>Tue, 15 Dec 2026 17:52:17 +0100</pubDate>
+    </item>
+    <item>
+      <title>The Hungarian Daily — 2026-12-16</title>
+      <description><![CDATA[Ray brings you the latest for Wednesday, December 16, 2026, covering a major residential flat explosion in Budapest, the final integration stage of a prominent Hungarian bank, and Fitch affirming MVM's credit ratings with a stable outlook. Listen in for updates on Qvik payment milestones, central bank rate decisions, and transport delays on the Budapest-Belgrade railway line. Discover cultural highlights including Recirquel's returning production 'Kristály' and local discussions on urban transit. Tune in to stay fully informed on everything that matters for professionals living and working in Budapest.]]></description>
+      <guid isPermaLink="false">https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2026-12-16/HungaryDaily_Podcast_Final.mp3</guid>
+      <enclosure url="https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2026-12-16/HungaryDaily_Podcast_Final.mp3" length="18061522" type="audio/mpeg"/>
+      <itunes:duration>12:32</itunes:duration>
+      <pubDate>Wed, 16 Dec 2026 01:03:43 +0100</pubDate>
     </item>
   </channel>
 </rss>
