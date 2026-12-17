@@ -8,10 +8,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>en-US</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:03:47 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 03:19:41 +0000</lastBuildDate>
     <itunes:author>Eric Chi</itunes:author>
     <managingEditor>eric.chi1988@gmail.com (Eric Chi)</managingEditor>
-    <pubDate>Wed, 16 Dec 2026 01:03:43 +0100</pubDate>
+    <pubDate>Thu, 17 Dec 2026 04:19:36 +0100</pubDate>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
@@ -1901,6 +1901,14 @@ For upcoming events, enjoy free outdoor concerts at Budapest's historical venues
       <enclosure url="https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2026-12-16/HungaryDaily_Podcast_Final.mp3" length="18061522" type="audio/mpeg"/>
       <itunes:duration>12:32</itunes:duration>
       <pubDate>Wed, 16 Dec 2026 01:03:43 +0100</pubDate>
+    </item>
+    <item>
+      <title>The Hungarian Daily — 2026-12-17</title>
+      <description><![CDATA[Today's episode covers the latest EU summit developments in Brussels, friction over Ukraine funding and negotiation clusters, and updated 2027 inflation forecasts for Hungary. We also examine a new Dubai trade mission to Budapest and highlight festive Advent weekend programs running across the capital. Tune in for your essential daily briefing on business and life in Hungary.]]></description>
+      <guid isPermaLink="false">https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2026-12-17/HungaryDaily_Podcast_Final.mp3</guid>
+      <enclosure url="https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2026-12-17/HungaryDaily_Podcast_Final.mp3" length="9379674" type="audio/mpeg"/>
+      <itunes:duration>06:30</itunes:duration>
+      <pubDate>Thu, 17 Dec 2026 04:19:36 +0100</pubDate>
     </item>
   </channel>
 </rss>
