@@ -8,10 +8,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>en-US</language>
-    <lastBuildDate>Thu, 17 Dec 2026 03:19:41 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 02:25:47 +0000</lastBuildDate>
     <itunes:author>Eric Chi</itunes:author>
     <managingEditor>eric.chi1988@gmail.com (Eric Chi)</managingEditor>
-    <pubDate>Thu, 17 Dec 2026 04:19:36 +0100</pubDate>
+    <pubDate>Fri, 18 Dec 2026 03:25:43 +0100</pubDate>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
@@ -1909,6 +1909,14 @@ For upcoming events, enjoy free outdoor concerts at Budapest's historical venues
       <enclosure url="https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2026-12-17/HungaryDaily_Podcast_Final.mp3" length="9379674" type="audio/mpeg"/>
       <itunes:duration>06:30</itunes:duration>
       <pubDate>Thu, 17 Dec 2026 04:19:36 +0100</pubDate>
+    </item>
+    <item>
+      <title>The Hungarian Daily — 2026-12-18</title>
+      <description><![CDATA[Today's episode covers the parliamentary questioning of jailed former central bank officials, Hungary and Slovakia dropping their veto on Ukraine's EU membership bid, and Moody's placing MBH Bank under review. We also report on BMW Debrecen producing its 100,000th iX3 and recent labor market transparency figures. Events include weekend live music and cultural gatherings across Budapest. Tune in for your essential daily briefing.]]></description>
+      <guid isPermaLink="false">https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2026-12-18/HungaryDaily_Podcast_Final.mp3</guid>
+      <enclosure url="https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2026-12-18/HungaryDaily_Podcast_Final.mp3" length="9861163" type="audio/mpeg"/>
+      <itunes:duration>06:50</itunes:duration>
+      <pubDate>Fri, 18 Dec 2026 03:25:43 +0100</pubDate>
     </item>
   </channel>
 </rss>
