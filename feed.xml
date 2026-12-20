@@ -8,10 +8,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>en-US</language>
-    <lastBuildDate>Sat, 19 Dec 2026 02:12:04 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 01:58:04 +0000</lastBuildDate>
     <itunes:author>Eric Chi</itunes:author>
     <managingEditor>eric.chi1988@gmail.com (Eric Chi)</managingEditor>
-    <pubDate>Sat, 19 Dec 2026 03:11:59 +0100</pubDate>
+    <pubDate>Sun, 20 Dec 2026 02:57:59 +0100</pubDate>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
@@ -1925,6 +1925,14 @@ For upcoming events, enjoy free outdoor concerts at Budapest's historical venues
       <enclosure url="https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2026-12-19/HungaryDaily_Podcast_Final.mp3" length="10463024" type="audio/mpeg"/>
       <itunes:duration>07:15</itunes:duration>
       <pubDate>Sat, 19 Dec 2026 03:11:59 +0100</pubDate>
+    </item>
+    <item>
+      <title>The Hungarian Daily — 2026-12-20</title>
+      <description><![CDATA[Today on The Hungarian Daily, we examine Fidesz accusing the TISZA government of abandoning national interests over Ukraine's EU bid, alongside new developments in EU migration pact cooperation. We also cover plans for a major overhaul of the historic M1 metro line, a drop in Hungary's economic confidence to an eight-month low, and new water retention projects aimed at combating droughts. Events featured include Budapest bathed in Christmas lights and Formula 1 discussions regarding past events in Hungary. Tune in for your essential daily briefing on living and working in Budapest.]]></description>
+      <guid isPermaLink="false">https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2026-12-20/HungaryDaily_Podcast_Final.mp3</guid>
+      <enclosure url="https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2026-12-20/HungaryDaily_Podcast_Final.mp3" length="10897492" type="audio/mpeg"/>
+      <itunes:duration>07:33</itunes:duration>
+      <pubDate>Sun, 20 Dec 2026 02:57:59 +0100</pubDate>
     </item>
   </channel>
 </rss>
