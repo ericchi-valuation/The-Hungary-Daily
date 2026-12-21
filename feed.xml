@@ -8,10 +8,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>en-US</language>
-    <lastBuildDate>Sun, 20 Dec 2026 01:58:04 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 02:04:53 +0000</lastBuildDate>
     <itunes:author>Eric Chi</itunes:author>
     <managingEditor>eric.chi1988@gmail.com (Eric Chi)</managingEditor>
-    <pubDate>Sun, 20 Dec 2026 02:57:59 +0100</pubDate>
+    <pubDate>Mon, 21 Dec 2026 03:04:48 +0100</pubDate>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
@@ -1933,6 +1933,14 @@ For upcoming events, enjoy free outdoor concerts at Budapest's historical venues
       <enclosure url="https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2026-12-20/HungaryDaily_Podcast_Final.mp3" length="10897492" type="audio/mpeg"/>
       <itunes:duration>07:33</itunes:duration>
       <pubDate>Sun, 20 Dec 2026 02:57:59 +0100</pubDate>
+    </item>
+    <item>
+      <title>The Hungarian Daily — 2026-12-21</title>
+      <description><![CDATA[Hungary's average gross earnings rose by 7.7 percent in October to reach 745,900 Forints, while Moody's placed MBH Bank ratings on review for a downgrade. Public discourse continues over EU migration pact cooperation and the Paks nuclear power plant expansion. Local events feature the Nativity Scene Exhibition at St. Stephen's Basilica, an agnès b. photography exhibition at La Fab, and the conclusion of the Bartók World Competition. Tune in for your daily briefing on Budapest's business and cultural landscape.]]></description>
+      <guid isPermaLink="false">https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2026-12-21/HungaryDaily_Podcast_Final.mp3</guid>
+      <enclosure url="https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2026-12-21/HungaryDaily_Podcast_Final.mp3" length="13564490" type="audio/mpeg"/>
+      <itunes:duration>09:25</itunes:duration>
+      <pubDate>Mon, 21 Dec 2026 03:04:48 +0100</pubDate>
     </item>
   </channel>
 </rss>
