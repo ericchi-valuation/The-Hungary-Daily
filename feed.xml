@@ -8,10 +8,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>en-US</language>
-    <lastBuildDate>Fri, 25 Dec 2026 03:07:33 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 03:02:32 +0000</lastBuildDate>
     <itunes:author>Eric Chi</itunes:author>
     <managingEditor>eric.chi1988@gmail.com (Eric Chi)</managingEditor>
-    <pubDate>Fri, 25 Dec 2026 04:07:28 +0100</pubDate>
+    <pubDate>Sat, 26 Dec 2026 04:02:16 +0100</pubDate>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
@@ -1973,6 +1973,14 @@ For upcoming events, enjoy free outdoor concerts at Budapest's historical venues
       <enclosure url="https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2026-12-25/HungaryDaily_Podcast_Final.mp3" length="12528160" type="audio/mpeg"/>
       <itunes:duration>08:41</itunes:duration>
       <pubDate>Fri, 25 Dec 2026 04:07:28 +0100</pubDate>
+    </item>
+    <item>
+      <title>The Hungarian Daily — 2026-12-26</title>
+      <description><![CDATA[Ray presents the latest news from Budapest for Saturday, December 26, 2026, covering the parliamentary vote to abolish the Golden Visa scheme by 2027, BIG Shopping Centers acquiring a fifty percent stake in Etele Plaza, and updates on the Paks II nuclear plant payments and MOL's geothermal heating initiatives. Additional segments highlight industrial safety developments, healthcare reviews, and upcoming cultural and historical exhibitions across the capital. Tune in to stay informed on the business and economic trends shaping life in Budapest.]]></description>
+      <guid isPermaLink="false">https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2026-12-26/HungaryDaily_Podcast_Final.mp3</guid>
+      <enclosure url="https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2026-12-26/HungaryDaily_Podcast_Final.mp3" length="14025290" type="audio/mpeg"/>
+      <itunes:duration>09:44</itunes:duration>
+      <pubDate>Sat, 26 Dec 2026 04:02:16 +0100</pubDate>
     </item>
   </channel>
 </rss>
