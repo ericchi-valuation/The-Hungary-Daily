@@ -8,10 +8,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>en-US</language>
-    <lastBuildDate>Mon, 28 Dec 2026 02:56:49 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:43:43 +0000</lastBuildDate>
     <itunes:author>Eric Chi</itunes:author>
     <managingEditor>eric.chi1988@gmail.com (Eric Chi)</managingEditor>
-    <pubDate>Mon, 28 Dec 2026 03:56:33 +0100</pubDate>
+    <pubDate>Tue, 29 Dec 2026 05:43:37 +0100</pubDate>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
@@ -1997,6 +1997,14 @@ For upcoming events, enjoy free outdoor concerts at Budapest's historical venues
       <enclosure url="https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2026-12-28/HungaryDaily_Podcast_Final.mp3" length="13089270" type="audio/mpeg"/>
       <itunes:duration>09:05</itunes:duration>
       <pubDate>Mon, 28 Dec 2026 03:56:33 +0100</pubDate>
+    </item>
+    <item>
+      <title>The Hungarian Daily — 2026-12-29</title>
+      <description><![CDATA[Today on The Hungarian Daily, we cover Fidesz challenging the government's wealth tax at the Constitutional Court, Budapest's massive upcoming billboard removal mandate, and rising labor market demand for skilled professionals. We also highlight HUN-REN's international director search and new winter thermal bath admissions. Cultural picks feature top New Year welcome programs in Budapest and scenic illuminated dining igloos. Tune in for your essential daily briefing on living and working in Hungary.]]></description>
+      <guid isPermaLink="false">https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2026-12-29/HungaryDaily_Podcast_Final.mp3</guid>
+      <enclosure url="https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2026-12-29/HungaryDaily_Podcast_Final.mp3" length="13310580" type="audio/mpeg"/>
+      <itunes:duration>09:14</itunes:duration>
+      <pubDate>Tue, 29 Dec 2026 05:43:37 +0100</pubDate>
     </item>
   </channel>
 </rss>
