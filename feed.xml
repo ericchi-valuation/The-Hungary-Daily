@@ -8,10 +8,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>en-US</language>
-    <lastBuildDate>Tue, 29 Dec 2026 04:43:43 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 03:34:23 +0000</lastBuildDate>
     <itunes:author>Eric Chi</itunes:author>
     <managingEditor>eric.chi1988@gmail.com (Eric Chi)</managingEditor>
-    <pubDate>Tue, 29 Dec 2026 05:43:37 +0100</pubDate>
+    <pubDate>Wed, 30 Dec 2026 04:34:09 +0100</pubDate>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
@@ -2005,6 +2005,14 @@ For upcoming events, enjoy free outdoor concerts at Budapest's historical venues
       <enclosure url="https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2026-12-29/HungaryDaily_Podcast_Final.mp3" length="13310580" type="audio/mpeg"/>
       <itunes:duration>09:14</itunes:duration>
       <pubDate>Tue, 29 Dec 2026 05:43:37 +0100</pubDate>
+    </item>
+    <item>
+      <title>The Hungarian Daily — 2026-12-30</title>
+      <description><![CDATA[Ray brings you the latest economic, business, and policy updates for foreign professionals in Budapest on Wednesday, December 30, 2026. Today's episode covers Magyar Telekom reaching historic highs on the Budapest Stock Exchange, Opel securing a 6 billion Forint investment for electric drive production in Szentgotthárd, and new priority infrastructure designations for the railway line linking Budapest to Kecskemét. We also highlight upcoming industry presentations from Delta Group and municipal discussions regarding outdoor advertising rules across the capital. Tune in to stay ahead of the economic shifts shaping your life in Hungary.]]></description>
+      <guid isPermaLink="false">https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2026-12-30/HungaryDaily_Podcast_Final.mp3</guid>
+      <enclosure url="https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2026-12-30/HungaryDaily_Podcast_Final.mp3" length="7970315" type="audio/mpeg"/>
+      <itunes:duration>05:32</itunes:duration>
+      <pubDate>Wed, 30 Dec 2026 04:34:09 +0100</pubDate>
     </item>
   </channel>
 </rss>
