@@ -8,10 +8,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>en-US</language>
-    <lastBuildDate>Wed, 30 Dec 2026 03:34:23 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 03:46:13 +0000</lastBuildDate>
     <itunes:author>Eric Chi</itunes:author>
     <managingEditor>eric.chi1988@gmail.com (Eric Chi)</managingEditor>
-    <pubDate>Wed, 30 Dec 2026 04:34:09 +0100</pubDate>
+    <pubDate>Thu, 31 Dec 2026 04:46:09 +0100</pubDate>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
@@ -2013,6 +2013,14 @@ For upcoming events, enjoy free outdoor concerts at Budapest's historical venues
       <enclosure url="https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2026-12-30/HungaryDaily_Podcast_Final.mp3" length="7970315" type="audio/mpeg"/>
       <itunes:duration>05:32</itunes:duration>
       <pubDate>Wed, 30 Dec 2026 04:34:09 +0100</pubDate>
+    </item>
+    <item>
+      <title>The Hungarian Daily — 2026-12-31</title>
+      <description><![CDATA[Today on The Hungarian Daily for Thursday, December 31, 2026, we cover the government's announcement to set a euro adoption timetable in 2027, recent political discussions involving EU and TISZA representatives, and international investor interest from billionaire Khalaf Ahmad Al Habtoor. We also report on local healthcare pressures and the latest exchange rates. Upcoming events include the Salute to Vienna New Year's Concert. Tune in for your essential daily briefing on Budapest life and business.]]></description>
+      <guid isPermaLink="false">https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2026-12-31/HungaryDaily_Podcast_Final.mp3</guid>
+      <enclosure url="https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2026-12-31/HungaryDaily_Podcast_Final.mp3" length="11200304" type="audio/mpeg"/>
+      <itunes:duration>07:46</itunes:duration>
+      <pubDate>Thu, 31 Dec 2026 04:46:09 +0100</pubDate>
     </item>
   </channel>
 </rss>
