@@ -8,10 +8,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>en-US</language>
-    <lastBuildDate>Thu, 31 Dec 2026 03:46:13 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 03:55:06 +0000</lastBuildDate>
     <itunes:author>Eric Chi</itunes:author>
     <managingEditor>eric.chi1988@gmail.com (Eric Chi)</managingEditor>
-    <pubDate>Thu, 31 Dec 2026 04:46:09 +0100</pubDate>
+    <pubDate>Fri, 01 Jan 2027 04:55:00 +0100</pubDate>
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
@@ -2021,6 +2021,14 @@ For upcoming events, enjoy free outdoor concerts at Budapest's historical venues
       <enclosure url="https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2026-12-31/HungaryDaily_Podcast_Final.mp3" length="11200304" type="audio/mpeg"/>
       <itunes:duration>07:46</itunes:duration>
       <pubDate>Thu, 31 Dec 2026 04:46:09 +0100</pubDate>
+    </item>
+    <item>
+      <title>The Hungarian Daily — 2027-01-01</title>
+      <description><![CDATA[Join Ray on Friday, January 01, 2027, for the latest updates on Budapest weather, stable exchange rates, and international economic impacts affecting Hungary. We explore discussions around international political ties, the outlook for public discourse, and Budapest's exciting 2027 museum exhibition lineup featuring Brueghel and Lorenzo Lotto. Tune in to stay informed on everything happening in your city.]]></description>
+      <guid isPermaLink="false">https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2027-01-01/HungaryDaily_Podcast_Final.mp3</guid>
+      <enclosure url="https://github.com/ericchi-valuation/The-Hungary-Daily/releases/download/ep-2027-01-01/HungaryDaily_Podcast_Final.mp3" length="8394753" type="audio/mpeg"/>
+      <itunes:duration>05:49</itunes:duration>
+      <pubDate>Fri, 01 Jan 2027 04:55:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
